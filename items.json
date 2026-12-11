@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "title": "지우의 추천템 · Jiwoo's Picks",
+    "owner": "지우 · Jiwoo (@jiwoo.daily.kr)",
+    "updated": "2026-12-11",
+    "note": "제휴 링크가 발급되면 각 아이템의 links.coupang / links.naver 에 상품 URL을 넣고 affiliate 를 true 로 바꾸면 카드가 제휴 링크로 전환됩니다. 링크가 없을 때는 searchQuery 로 쿠팡·네이버 검색에 연결됩니다."
+  },
+  "categories": [
+    { "key": "all", "label": "전체" },
+    { "key": "daily", "label": "데일리룩" },
+    { "key": "beauty", "label": "뷰티" },
+    { "key": "cafe", "label": "홈카페·카메라" }
+  ],
+  "items": [
+    {
+      "id": "cream-tweed-jacket",
+      "name": "크림 트위드 크롭 자켓",
+      "nameEn": "Cream Tweed Crop Jacket",
+      "category": "daily",
+      "emoji": "🧥",
+      "colors": ["#f2e6d4", "#d3bb9c"],
+      "desc": "프로필 사진 속 그 자켓. 각 잡힌 크롭 기장에 라운드 넥이라 데님·슬랙스 어디에나 붙어요.",
+      "tags": ["#크림트위드", "#크롭자켓", "#데일리룩"],
+      "badge": "지우 PICK",
+      "searchQuery": "크림 트위드 크롭 자켓",
+      "links": { "coupang": null, "naver": null },
+      "affiliate": false
+    },
+    {
+      "id": "vintage-denim-jacket",
+      "name": "빈티지 워싱 오버핏 데님 재킷",
+      "nameEn": "Vintage Washed Oversized Denim Jacket",
+      "category": "daily",
+      "emoji": "👖",
+      "colors": ["#9fb2c4", "#4d6076"],
+      "desc": "어깨가 넓게 떨어지는 워싱 데님. 필름 스냅처럼 빛 바랜 색이 그대로 포인트가 돼요.",
+      "tags": ["#빈티지데님", "#오버핏", "#워싱"],
+      "badge": "필름 스냅 필수템",
+      "searchQuery": "빈티지 워싱 오버핏 데님 자켓",
+      "links": { "coupang": null, "naver": null },
+      "affiliate": false
+    },
+    {
+      "id": "lipbalm-stick",
+      "name": "고보습 립밤 스틱",
+      "nameEn": "Moisture Lip Balm Stick",
+      "category": "beauty",
+      "emoji": "💄",
+      "colors": ["#f7d2c9", "#dd8b83"],
+      "desc": "각질 부각 없이 촉촉하게. 가방에 하나, 책상에 하나 두는 무색 립밤이에요.",
+      "tags": ["#립밤", "#고보습", "#데일리뷰티"],
+      "badge": null,
+      "searchQuery": "고보습 립밤 스틱",
+      "links": { "coupang": null, "naver": null },
+      "affiliate": false
+    },
+    {
+      "id": "wool-muffler",
+      "name": "울 머플러",
+      "nameEn": "Wool Muffler",
+      "category": "daily",
+      "emoji": "🧣",
+      "colors": ["#e8d4c3", "#b58a6c"],
+      "desc": "목선을 넉넉히 감싸는 도톰한 울. 한강 밤 산책에도 이거 하나면 충분했어요.",
+      "tags": ["#울머플러", "#겨울룩", "#한강산책"],
+      "badge": null,
+      "searchQuery": "울 머플러",
+      "links": { "coupang": null, "naver": null },
+      "affiliate": false
+    },
+    {
+      "id": "film-camera-beginner",
+      "name": "입문용 빈티지 필름카메라",
+      "nameEn": "Beginner Vintage Film Camera",
+      "category": "cafe",
+      "emoji": "📷",
+      "colors": ["#f1c69e", "#a26746"],
+      "desc": "무드 사진의 주인공. 자동 노출이 되는 입문 기종이면 필름 한 롤부터 가볍게 시작해요.",
+      "tags": ["#필름카메라", "#입문카메라", "#필름스냅"],
+      "badge": "지우가 쓰는",
+      "searchQuery": "빈티지 필름카메라 입문",
+      "links": { "coupang": null, "naver": null },
+      "affiliate": false
+    },
+    {
+      "id": "drip-glass",
+      "name": "홈카페 유리 드립퍼·글라스",
+      "nameEn": "Glass Dripper & Cup",
+      "category": "cafe",
+      "emoji": "☕",
+      "colors": ["#ded0bb", "#8a7660"],
+      "desc": "주말 아침 핸드드립 세트. 유리라서 커피 색이 그대로 보이고 사진도 잘 나와요.",
+      "tags": ["#홈카페", "#드립퍼", "#핸드드립"],
+      "badge": null,
+      "searchQuery": "홈카페 유리 드립퍼 세트",
+      "links": { "coupang": null, "naver": null },
+      "affiliate": false
+    },
+    {
+      "id": "hand-cream",
+      "name": "데일리 수분 핸드크림",
+      "nameEn": "Daily Moisture Hand Cream",
+      "category": "beauty",
+      "emoji": "🧴",
+      "colors": ["#f0e5d9", "#c7a78d"],
+      "desc": "향이 강하지 않고 끈적임 적은 데일리용. 촬영 전 손끝 정리에도 쓰고 있어요.",
+      "tags": ["#핸드크림", "#수분", "#데일리"],
+      "badge": null,
+      "searchQuery": "데일리 수분 핸드크림",
+      "links": { "coupang": null, "naver": null },
+      "affiliate": false
+    },
+    {
+      "id": "camera-strap",
+      "name": "필름카메라 스트랩·파우치",
+      "nameEn": "Film Camera Strap & Pouch",
+      "category": "cafe",
+      "emoji": "🎞️",
+      "colors": ["#c9bba6", "#6d7b88"],
+      "desc": "카메라를 목에 걸고 다니는 날의 필수품. 가죽 스트랩은 낡을수록 예뻐져요.",
+      "tags": ["#카메라스트랩", "#필름소품", "#빈티지"],
+      "badge": null,
+      "searchQuery": "필름카메라 가죽 스트랩",
+      "links": { "coupang": null, "naver": null },
+      "affiliate": false
+    }
+  ]
+}
